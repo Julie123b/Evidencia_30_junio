@@ -1,0 +1,5 @@
+Proyecto: Conservar Sostenible - Frontend
+Evidencia: GA7-220501096-AA4-EV03
+Autora: Julie Dayanne Bohórquez Chacón
+Repositorio en GitHub:
+https://github.com/Julie123b/conservarsos_frontend.git  
